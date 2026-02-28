@@ -1,0 +1,104 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #333;
+}
+
+.cabecalho {
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+}
+
+.cabecalho h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.conteudo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.formulario-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 500px;
+}
+
+
+.campo {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #4e73df;
+    outline: none;
+    box-shadow: 0 0 5px rgba(78, 115, 223, 0.4);
+}
+
+.botao-container {
+    text-align: center;
+}
+
+button {
+    background: #4e73df;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #2e59d9;
+    transform: translateY(-2px);
+}
+
+.rodape {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.1);
+    color: white;
+    font-size: 0.9rem;
+}
